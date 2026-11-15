@@ -1,5 +1,7 @@
 # Silicon Carbide Imperative Library
 
+![Silicon Carbide Imperative Library](assets/library_01.jpg)
+
 > **A browsable index of written research published by Silicon Carbide Imperative.**
 
 [![Status: Index published](https://img.shields.io/badge/Status-Index_published-lightgrey)](https://scimperative.com/?view=library)
