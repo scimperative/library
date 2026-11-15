@@ -16,14 +16,14 @@ The website imports the entry list from `src/entries.ts` and renders it using th
 
 ## Development
 
-The Library is included as a submodule in the website repository. To make changes, clone the site with its submodules:
+Clone this repository to add or update entries:
 
 ```bash
-git clone --recurse-submodules https://github.com/scimperative/scimperative.com.git
-cd scimperative.com
+git clone https://github.com/scimperative/library.git
+cd library
 ```
 
-Commit and push Library changes from this repository, then advance the `library` submodule pin in the website repository.
+After pushing changes here, advance the `library` submodule pin in the website repository.
 
 ## Links
 
