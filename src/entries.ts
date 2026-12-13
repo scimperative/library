@@ -8,9 +8,15 @@ export interface LibraryEntry {
 
 export const LIBRARY_ENTRIES: readonly LibraryEntry[] = [
   {
+    title: 'Can SpaceX Buy Its Way Past the Turbine Queue?',
+    date: '2026-12-13',
+    summary:
+      'Single-crystal blades depend on process knowledge that takes years to build, and money can only take you so far to speed this up.',
+    href: 'https://scimperative.substack.com/p/can-spacex-buy-its-way-past-the-turbine',
+  },
+  {
     title: 'Does Orbit Really Give You 8x More Solar Energy Than the Ground?',
     date: '2026-11-08',
-    subtitle: 'SC Imperative Sandbox | LIB-STD-002',
     summary:
       'Stress-testing Google’s orbital solar claims against desert baselines, heat, and five-year degradation.',
     href: 'https://scimperative.substack.com/p/does-orbit-really-give-you-8x-more',
@@ -18,7 +24,6 @@ export const LIBRARY_ENTRIES: readonly LibraryEntry[] = [
   {
     title: 'What An Eclipse Costs a Solar Array',
     date: '2026-10-28',
-    subtitle: 'SC Imperative Sandbox | LIB-NTE-005',
     summary:
       'Why “nearly doubles” is a stretch for Low Earth Orbit solar arrays when comparing continuously illuminated orbits to those with a day/night cycle.',
     href: 'https://scimperative.substack.com/p/what-an-eclipse-costs-a-solar-array',
@@ -33,7 +38,6 @@ export const LIBRARY_ENTRIES: readonly LibraryEntry[] = [
   {
     title: 'The Keystone Parameter of Deployed Orbital AI Compute',
     date: '2026-10-23',
-    subtitle: 'SC Imperative Sandbox | LIB-STD-001',
     summary:
       'A first-principles thermal audit of orbital data centre claims and why radiator temperature is a crucial scalability factor.',
     href: 'https://scimperative.substack.com/p/the-keystone-parameter-of-deployed',
@@ -41,7 +45,6 @@ export const LIBRARY_ENTRIES: readonly LibraryEntry[] = [
   {
     title: 'Physics-Based Sandbox Architecture and Orbital Compute Thermal Rejection Limits',
     date: '2026-10-23',
-    subtitle: 'SC Imperative Sandbox | LIB-NTE-003',
     summary:
       'A zero-backend physics engine and first-principles thermal reality check for space-based AI.',
     href: 'https://scimperative.substack.com/p/physics-based-sandbox-architecture',
@@ -49,7 +52,6 @@ export const LIBRARY_ENTRIES: readonly LibraryEntry[] = [
   {
     title: 'One Reason Cooling AI in Orbit is Harder Than You Thought',
     date: '2026-10-23',
-    subtitle: 'SC Imperative Sandbox | LIB-NTE-002',
     summary:
       'Radiators get the headlines, but pushing coolant through a spacecraft scales painful power costs.',
     href: 'https://scimperative.substack.com/p/one-reason-cooling-ai-in-orbit-is',
